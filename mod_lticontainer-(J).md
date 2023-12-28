@@ -134,12 +134,12 @@ adminユーザで Moodleにログインする
 - Charts 機能を使用するには [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy(J)) を動かさないといけない．
 #### 直近 Charts
 - デフォルトで直近 90分間のチャートを表示．
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="30%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="50%">
 
 #### 任意の期間の Charts
 - デフォルトで過去7日間のチャートを表示．
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/00180b43-0553-4d93-bcd2-cbc89429e2ad" width="30%">
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/55fecf1b-5d6d-4a19-87fd-c35e56c5082b" width="30%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/00180b43-0553-4d93-bcd2-cbc89429e2ad" width="50%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/55fecf1b-5d6d-4a19-87fd-c35e56c5082b" width="50%">
 
 ### LTI Connections
 - 制御下に置く，LTIコネクション（外部ツールのインスタンス）の一覧
