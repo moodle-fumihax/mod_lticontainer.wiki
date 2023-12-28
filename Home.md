@@ -6,7 +6,7 @@
 - Used in combination with [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner.git)
     - It is useless unless used in combination with LTIContainerSpawner.
 
-* See also Wiki (Moodle + JupyterHub)
+* See also Wiki 
     * [**Moodle + JupyterHub**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Moodle-&-JupyterHub)
     * [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/LTIContainerSpawner)
 
