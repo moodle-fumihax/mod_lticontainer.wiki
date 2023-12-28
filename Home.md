@@ -6,9 +6,9 @@
 - Used in combination with [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner.git)
     - It is useless unless used in combination with LTIContainerSpawner.
 
-* See also Wiki
-    * [**Moodle + JupyterHub**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/Moodle-+-JupyterHub)
-    * [**LTIContainerSpawner**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/LTIContainerSpawner)
+* See also Wiki (Moodle + JupyterHub)
+    * [**Moodle + JupyterHub**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Moodle-&-JupyterHub)
+    * [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/LTIContainerSpawner)
 
 <img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/4e4348d6-5145-44a0-90d1-5a6f434862fc" width="65%">
 
@@ -259,7 +259,7 @@ Log in to Moodle as admin user
 #### Other custom parameters
 - **lms_sessionifo** 
     - The instance ID of this module and the ID of the corresponding LTI connection (external tool) instance are automatically set. ex. lms_sessionifo=6,13
-    - There is nothing for the user to worry about. This data is actually sent to the [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy) .
+    - There is nothing for the user to worry about. This data is actually sent to the [**Ltictr_Proxy**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Ltictr_Proxy) .
 - **lms_iframe**
     - iframe support. Automatically set.
     - It works without setting the host_url, but the default host_url is a bit lax for security reasons. Set the actual URL if you can. 
