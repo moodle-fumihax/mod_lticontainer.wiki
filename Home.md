@@ -1,4 +1,4 @@
-# Overview
+## Overview
 - [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_autoattendmod.git) is a module that supports the setting of LTI custom parameters in Moodle.
     - v1.2.0 (10/07/2022)  support of multi Moodle Hosts
     - v1.3.0 (19/07/2022)  support of JupyterHub API
@@ -14,13 +14,13 @@
 
 - Note: Since **the xmlrpc function was removed** from the core in Moodle 4.1.5 or later, **REST** is now used for communication with ltictr_proxy and Moodle.
 
-# Functions
+## Functions
 - **LTI custom parameters** configuration support.
 - Communicates with Docker/Podman hosts. (container_rsock.sh)
     - Get the name of the container image.
     - Remote creation (this function is off by default) and remote deletion of volumes.
 
-# Install
+## Install
 - Login to the Moodle host and work as root.
 ```
 # cd [Moodle Path]/mod
@@ -31,7 +31,7 @@
 Log in to Moodle as admin user
 ```
 
-# Module Settings
+## Module Settings
 ### Settings of LTIContainerSpawner module（**"Over View"** Tab -> **Edit settings** ）
 #### Settings of Container and LTI
 - **JupyterHub (container host) URL**
@@ -121,7 +121,7 @@ Log in to Moodle as admin user
   - **`alter table mdl_lti modify column instructorcustomparameters longtext;`**
 
 
-# Operation (Tab)
+## Operation (Tab)
 ### Over View
 - Show current settings
 - **Edit settings** to go to the settings page.
@@ -281,7 +281,7 @@ Log in to Moodle as admin user
 #### Display of LTI Custom Parameters
 - Select Yes for **Show custom parameters** in the module settings to display the current LTI custom parameters.
 
-# Example of usage
+## Example of usage
 #### Creating assignments
 1. Settings
     - Accessible Users : **Blank**
@@ -313,7 +313,7 @@ Log in to Moodle as admin user
         - Only the grading teacher will be able to access the Submit volume.
     - The **extract** and **tocsv** commands can be used for grading.
 
-# Reference
+## Reference
 ### Presentation
 - [Moodle Moot 2022](https://moodlejapan.org/course/view.php?id=89), Slide：[Moodle_JupyterHub.pdf](uploads/437b4e14fd3a3440bf4e2d9b001ce4c7/Moodle_JupyterHub.pdf) (19/2/2022)
 
