@@ -1,5 +1,5 @@
 # 概要
-- [**mod_lticontainer**](https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer) はMoodle のLTIカスタムパラメータの設定をサポートするモジュールである．
+- [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_autoattendmod.git) はMoodle のLTIカスタムパラメータの設定をサポートするモジュールである．
   - v1.2.0 (2022/07/10) 複数 Moodle Host のサポート
   - v1.3.0 (2022/07/19) JupyterHub API のサポート
   - **v1.4.0** (2023/08/27) REST サポート
@@ -10,7 +10,7 @@
   * [**Moodle + JupyterHub**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/Moodle-+-JupyterHub-(J))
   * [**LTIContainerSpawner**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/LTIContainerSpawner(J))
 
-![](uploads/ba29433830c9066e84ae8c52a2265358/LTICTR.png){width="65%"}
+![](https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/4e4348d6-5145-44a0-90d1-5a6f434862fc/LTICTR_REST.png){width="65%"}
 
 - 注) Moodle 4.1.5 よりコアから **xmlrpc機能が削除**されたので，現在は ltictr_proxyから Moodleへの通信は **REST**を使用している．
 
