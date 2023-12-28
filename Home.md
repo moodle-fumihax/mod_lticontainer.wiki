@@ -16,7 +16,7 @@
 - Note: Since **the xmlrpc function was removed** from the core in Moodle 4.1.5 or later, **REST** is now used for communication with ltictr_proxy and Moodle.
 
 ## Functions
-- **LTI custom parameters** configuration support.
+- **LTI custom parameters** configuration support for [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner).
 - Communicates with Docker/Podman hosts. (container_rsock.sh)
     - Get the name of the container image.
     - Remote creation (this function is off by default) and remote deletion of volumes.
