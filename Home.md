@@ -1,10 +1,10 @@
 # mod_lticontainer
 ## Overview
-- [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_autoattendmod.git) is a module that supports the setting of LTI custom parameters in Moodle.
+- [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_lticontainer) is a module that supports the setting of LTI custom parameters in Moodle.
     - v1.2.0 (10/07/2022)  support of multi Moodle Hosts
     - v1.3.0 (19/07/2022)  support of JupyterHub API
     - **v1.4.0** (27/08/2023) support of REST
-- Used in combination with [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner.git)
+- Used in combination with [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner)
     - It is useless unless used in combination with LTIContainerSpawner.
 
 * See also Wiki 
