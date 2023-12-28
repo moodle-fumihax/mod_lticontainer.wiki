@@ -133,12 +133,12 @@ Log in to Moodle as admin user
 - To use the Charts function, you need to execute **ltictr_proxy**.
 #### Real Time Charts
 - Default period time is 90 minutes.
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="40%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="45%">
 
 #### Any Period Time Charts
 - Default period time is 7 days.
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/00180b43-0553-4d93-bcd2-cbc89429e2ad" width="50%">
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/55fecf1b-5d6d-4a19-87fd-c35e56c5082b" width="50%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/00180b43-0553-4d93-bcd2-cbc89429e2ad" width="45%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/55fecf1b-5d6d-4a19-87fd-c35e56c5082b" width="45%">
 
 ### LTI Connections
 - List of LTI connections (instances of external tools) under your control
