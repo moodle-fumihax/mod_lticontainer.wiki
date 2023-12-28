@@ -1,9 +1,9 @@
 ## 概要
-- [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_autoattendmod.git) はMoodle のLTIカスタムパラメータの設定をサポートするモジュールである．
+- [**mod_lticontainer**](https://github.com/moodle-fumihax/mod_lticontainer) はMoodle のLTIカスタムパラメータの設定をサポートするモジュールである．
   - v1.2.0 (2022/07/10) 複数 Moodle Host のサポート
   - v1.3.0 (2022/07/19) JupyterHub API のサポート
   - **v1.4.0** (2023/08/27) REST サポート
-- [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/LTIContainerSpawner-(J)) との組み合わせで使用する．
+- [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner) との組み合わせで使用する．
   - LTIContainerSpawner との組み合わせで使用しなければ意味は無い．
 
 * 追加参照 Wiki
