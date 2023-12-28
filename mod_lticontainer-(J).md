@@ -26,9 +26,9 @@
 - Moodle ホストにログインし，root で作業．
 ```plaintext
 # cd [Moodle Path]/mod
-# git clone https://gitlab.nsl.tuis.ac.jp/iseki/mod_lticontainer.git
-# mv mod_lticontainer lticontainer
+#  git clone https://github.com/moodle-fumihax/mod_lticontainer.git lticontainer
 # chown -R [wwwサーバの実効ユーザ].[wwwサーバの実効グループ] lticontainer
+
 adminユーザで Moodleにログインする
 ```
 
@@ -128,17 +128,18 @@ adminユーザで Moodleにログインする
 ### Dashboard
 - Dashboard 機能を使用するには [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy(J)) を動かさないといけない．
 
-![](uploads/71461918d61f7f5976847e66412d8525/dashboard.png){width="70%"}
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/8319005a-12ce-47c7-b179-d973a4a78b64" width="70%">
 
 ### Charts
 - Charts 機能を使用するには [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy(J)) を動かさないといけない．
 #### 直近 Charts
 - デフォルトで直近 90分間のチャートを表示．
-![](uploads/6045a52a9a06a10811d11a499099fe5b/realtime_per_task_BK.png){width="30%"}
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="30%">
 
 #### 任意の期間の Charts
 - デフォルトで過去7日間のチャートを表示．
-![](uploads/ef178e4354c770b7d65782996648be46/per_user_BK.png){width="30%"} ![](uploads/7a9d95674afa32ef40c07727223acaef/per_task_BK.png){width="30%"}
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/00180b43-0553-4d93-bcd2-cbc89429e2ad" width="30%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/55fecf1b-5d6d-4a19-87fd-c35e56c5082b" width="30%">
 
 ### LTI Connections
 - 制御下に置く，LTIコネクション（外部ツールのインスタンス）の一覧
@@ -161,7 +162,8 @@ adminユーザで Moodleにログインする
   - 通常は DB上のデータを書き換えるだけ．
   - カスタムパラメータ自体は，JupyterHubに実際に接続（ログイン）した時に送られる．
   - 設定により，データを更新したタイミングで Dockerのボリュームを作成するように設定することも可能．
-* LTI カスタムパラメータの設定画面 ![LTI_Edit](uploads/97bfc80a4377e7d7045c08f381692337/LTI_Edit.png)
+* LTI カスタムパラメータの設定画面 
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/52b67680-a8b0-4f47-bc51-c8ff5fb5e77d">
 
 #### Accessible users
 - LTIカスタムパラメータ **lms_users** に対応．
@@ -261,7 +263,7 @@ adminユーザで Moodleにログインする
 #### その他のカスタムパラメータ
 - **lms_sessionifo**
   - このモジュールのインスタンスIDと対応する LTIコネクション（外部ツール）のインスタンスのIDが自動的に設定される．例）lms_sessionifo=6,13
-  - ユーザが気にすることは何もない．このデータは実際には [**Feserver**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Feserver(J)) の feplg_nbwsモジュール または [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy(J)) に送られる．
+  - ユーザが気にすることは何もない．このデータは実際には [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy(J)) に送られる．
 - **lms_iframe**
   - iframe サポート．自動的に設定される．
   - host_url を設定しなくとも動くが，デフォルト設定の host_url ではセキュリティ的には少し甘い．可能ならば実際のURLを設定する．
