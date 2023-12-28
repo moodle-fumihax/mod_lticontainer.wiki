@@ -323,6 +323,6 @@ adminユーザで Moodleにログインする
 
 ## 参考
 ### 口頭発表
-- [Moodle Moot 2022](https://moodlejapan.org/course/view.php?id=89), Slide：[Moodle_JupyterHub.pdf](uploads/437b4e14fd3a3440bf4e2d9b001ce4c7/Moodle_JupyterHub.pdf) (2022/2/19)
+- [Moodle Moot 2022](https://moodlejapan.org/course/view.php?id=89) (2022/2/19)
 ### 論文
 - "[LTI カスタムパラメータによる Moodle - JupyterHub 連携に関する研究](https://moodlejapan.org/pluginfile.php/17442/mod_resource/content/1/proceedings2022.pdf)" 井関 文一, 浦野 真典, 日本ムードル協会全国大会発表論文集 10, pp.20-25, 2022年7月22
