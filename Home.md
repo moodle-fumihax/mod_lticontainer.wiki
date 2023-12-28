@@ -133,7 +133,7 @@ Log in to Moodle as admin user
 - To use the Charts function, you need to execute **ltictr_proxy**.
 #### Real Time Charts
 - Default period time is 90 minutes.
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="60%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="50%">
 
 #### Any Period Time Charts
 - Default period time is 7 days.
