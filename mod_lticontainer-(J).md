@@ -7,8 +7,8 @@
   - LTIContainerSpawner との組み合わせで使用しなければ意味は無い．
 
 * 追加参照 Wiki
-  * [**Moodle + JupyterHub**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/Moodle-+-JupyterHub-(J))
-  * [**LTIContainerSpawner**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/LTIContainerSpawner(J))
+  * [**Moodle + JupyterHub**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Moodle-&-JupyterHub-(J))
+  * [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/LTIContainerSpawner-(J))
 <!--
 (![](https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/4e4348d6-5145-44a0-90d1-5a6f434862fc/LTICTR_REST.png){width="30%"}
 -->
@@ -17,7 +17,7 @@
 - 注) Moodle 4.1.5 よりコアから **xmlrpc機能が削除**されたので，現在は ltictr_proxyから Moodleへの通信は **REST**を使用している．
 
 ## 機能
-- **[LTIContainerSpawner](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/LTIContainerSpawner(J))** 用の **LTIカスタムパラメータ** の設定サポートを行う．
+- **[LTIContainerSpawner](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/LTIContainerSpawner-(J))** 用の **LTIカスタムパラメータ** の設定サポートを行う．
 - Docker/Podmanホストとの通信機能を有する．(container_rsock.sh)
   - コンテナイメージの名称を取得する．
   - Volume のリモート作成（デフォルトではこの機能はOFF），リモート削除を行う．
@@ -126,12 +126,12 @@ adminユーザで Moodleにログインする
 - **Edit settings** から設定画面に移動可能．
 - 
 ### Dashboard
-- Dashboard 機能を使用するには [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy(J)) を動かさないといけない．
+- Dashboard 機能を使用するには [**Ltictr_Proxy**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Ltictr_Proxy-(J)) を動かさないといけない．
 
 <img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/8319005a-12ce-47c7-b179-d973a4a78b64" width="70%">
 
 ### Charts
-- Charts 機能を使用するには [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy(J)) を動かさないといけない．
+- Charts 機能を使用するには [**Ltictr_Proxy**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Ltictr_Proxy-(J)) を動かさないといけない．
 #### 直近 Charts
 - デフォルトで直近 90分間のチャートを表示．
 <img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/c46795b2-d5df-4473-b790-5a294cddb6fb" width="60%">
@@ -264,7 +264,7 @@ adminユーザで Moodleにログインする
 #### その他のカスタムパラメータ
 - **lms_sessionifo**
   - このモジュールのインスタンスIDと対応する LTIコネクション（外部ツール）のインスタンスのIDが自動的に設定される．例）lms_sessionifo=6,13
-  - ユーザが気にすることは何もない．このデータは実際には [**Ltictr_Proxy**](https://gitlab.nsl.tuis.ac.jp/iseki/lticontainerspawner/-/wikis/md/Ltictr_Proxy(J)) に送られる．
+  - ユーザが気にすることは何もない．このデータは実際には [**Ltictr_Proxy**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Ltictr_Proxy-(J)) に送られる．
 - **lms_iframe**
   - iframe サポート．自動的に設定される．
   - host_url を設定しなくとも動くが，デフォルト設定の host_url ではセキュリティ的には少し甘い．可能ならば実際のURLを設定する．
