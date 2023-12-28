@@ -137,8 +137,8 @@ Log in to Moodle as admin user
 
 #### Any Period Time Charts
 - Default period time is 7 days.
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/00180b43-0553-4d93-bcd2-cbc89429e2ad" width="40%">
-<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/55fecf1b-5d6d-4a19-87fd-c35e56c5082b" width="40%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/00180b43-0553-4d93-bcd2-cbc89429e2ad" width="50%">
+<img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/55fecf1b-5d6d-4a19-87fd-c35e56c5082b" width="50%">
 
 ### LTI Connections
 - List of LTI connections (instances of external tools) under your control
