@@ -17,7 +17,7 @@
 - 注) Moodle 4.1.5 よりコアから **xmlrpc機能が削除**されたので，現在は ltictr_proxyから Moodleへの通信は **REST**を使用している．
 
 ## 機能
-- **[LTIContainerSpawner](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/LTIContainerSpawner-(J))** 用の **LTIカスタムパラメータ** の設定サポートを行う．
+- **[LTIContainerSpawner](https://github.com/jupyter-fumihax/lticontainerspawner)** 用の **LTIカスタムパラメータ** の設定サポートを行う．
 - Docker/Podmanホストとの通信機能を有する．(container_rsock.sh)
   - コンテナイメージの名称を取得する．
   - Volume のリモート作成（デフォルトではこの機能はOFF），リモート削除を行う．
