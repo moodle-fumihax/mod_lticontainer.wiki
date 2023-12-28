@@ -9,7 +9,7 @@
 
 * See also Wiki 
     * [**Moodle + JupyterHub**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Moodle-&-JupyterHub)
-    * [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/Ltictr_Proxy-(J))
+    * [**LTIContainerSpawner**](https://github.com/jupyter-fumihax/lticontainerspawner/wiki/LTIContainerSpawner-(J))
 
 <img src="https://github.com/moodle-fumihax/mod_lticontainer/assets/95947474/4e4348d6-5145-44a0-90d1-5a6f434862fc" width="65%">
 
