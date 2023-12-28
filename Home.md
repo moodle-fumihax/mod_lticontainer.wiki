@@ -315,8 +315,7 @@ Log in to Moodle as admin user
 
 ## Reference
 ### Presentation
-- [Moodle Moot 2022](https://moodlejapan.org/course/view.php?id=89) (19/2/2022)
-
+- [Moodle Moot 2022](https://moodlejapan.org/course/view.php?id=89) (2/19/2022)
 ### Paper
 - "[Moodle and JupyterHub Integration
 by LTI Custom Parameters](https://moodlejapan.org/pluginfile.php/17442/mod_resource/content/1/proceedings2022.pdf)", Fumikazu Iseki and Masanori Urano, PROCEEDINGS OF MOODLEMOOT JAPAN 2022 ANNUAL CONFERENCE, pp.20-25, 7/22/2022
