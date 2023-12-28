@@ -315,7 +315,7 @@ Log in to Moodle as admin user
 
 ## Reference
 ### Presentation
-- [Moodle Moot 2022](https://moodlejapan.org/course/view.php?id=89), Slide：[Moodle_JupyterHub.pdf](uploads/437b4e14fd3a3440bf4e2d9b001ce4c7/Moodle_JupyterHub.pdf) (19/2/2022)
+- [Moodle Moot 2022](https://moodlejapan.org/course/view.php?id=89) (19/2/2022)
 
 ### Paper
 - "[Moodle and JupyterHub Integration
